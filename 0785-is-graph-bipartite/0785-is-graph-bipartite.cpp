@@ -1,34 +1,43 @@
 class Solution {
 public:
+
+    bool dfs(int node, int col, vector<vector<int>>& graph,
+             vector<int>& color) {
+
+        color[node] = col;
+
+        for(int neighbor : graph[node]) {
+
+            if(color[neighbor] == -1) {
+
+                if(!dfs(neighbor, 1 - col, graph, color)) {
+                    return false;
+                }
+            }
+            else if(color[neighbor] == col) {
+                return false;
+            }
+        }
+
+        return true;
+    }
+
     bool isBipartite(vector<vector<int>>& graph) {
-        int v = graph.size();
 
-        vector<int> color(v, -1);
+        int V = graph.size();
 
-        for (int i = 0; i < v; i++) {
-            if (color[i] == -1) {
-                queue<int> q;
+        vector<int> color(V, -1);
 
-                q.push(i);
-                color[i] = 0;
+        for(int i = 0; i < V; i++) {
 
-                while (!q.empty()) {
-                    int node = q.front();
-                    q.pop();
+            if(color[i] == -1) {
 
-                    for (int neighbor : graph[node]) {
-                        if (color[neighbor] == -1) {
-                            color[neighbor] = 1 - color[node];
-
-                            q.push(neighbor);
-                        } else if (color[neighbor] == color[node]) {
-
-                            return false;
-                        }
-                    }
+                if(!dfs(i, 0, graph, color)) {
+                    return false;
                 }
             }
         }
+
         return true;
     }
 };
