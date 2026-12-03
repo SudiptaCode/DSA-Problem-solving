@@ -70,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0785-is-graph-bipartite](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0785-is-graph-bipartite) |
 | [0951-flip-equivalent-binary-trees](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0951-flip-equivalent-binary-trees) |
 | [1202-smallest-string-with-swaps](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/1202-smallest-string-with-swaps) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 ## Binary Tree
 |  |
 | ------- |
@@ -133,6 +134,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0958-check-completeness-of-a-binary-tree](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0958-check-completeness-of-a-binary-tree) |
 | [0994-rotting-oranges](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0994-rotting-oranges) |
 | [1202-smallest-string-with-swaps](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/1202-smallest-string-with-swaps) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 ## Backtracking
 |  |
 | ------- |
@@ -193,6 +195,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0785-is-graph-bipartite](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0785-is-graph-bipartite) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [2076-process-restricted-friend-requests](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/2076-process-restricted-friend-requests) |
 ## Matrix
 |  |
@@ -236,4 +239,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/1202-smallest-string-with-swaps) |
+## Topological Sort
+|  |
+| ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Directed Acyclic Graph
+|  |
+| ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 <!---LeetCode Topics End-->
