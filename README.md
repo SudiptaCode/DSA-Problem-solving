@@ -67,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0543-diameter-of-binary-tree) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0653-two-sum-iv-input-is-a-bst) |
+| [0743-network-delay-time](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0785-is-graph-bipartite) |
 | [0951-flip-equivalent-binary-trees](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0951-flip-equivalent-binary-trees) |
 | [1202-smallest-string-with-swaps](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/1202-smallest-string-with-swaps) |
@@ -130,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0130-surrounded-regions](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0200-number-of-islands) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0653-two-sum-iv-input-is-a-bst) |
+| [0743-network-delay-time](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0785-is-graph-bipartite) |
 | [0958-check-completeness-of-a-binary-tree](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0958-check-completeness-of-a-binary-tree) |
 | [0994-rotting-oranges](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0994-rotting-oranges) |
@@ -176,6 +178,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0743-network-delay-time](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0743-network-delay-time) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Divide and Conquer
 |  |
@@ -194,6 +197,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Graph Theory
 |  |
 | ------- |
+| [0743-network-delay-time](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0743-network-delay-time) |
 | [0785-is-graph-bipartite](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0785-is-graph-bipartite) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [2076-process-restricted-friend-requests](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/2076-process-restricted-friend-requests) |
@@ -247,4 +251,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+## Shortest Path
+|  |
+| ------- |
+| [0743-network-delay-time](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0743-network-delay-time) |
+## Dijkstra's Algorithm
+|  |
+| ------- |
+| [0743-network-delay-time](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0743-network-delay-time) |
 <!---LeetCode Topics End-->
