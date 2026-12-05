@@ -123,6 +123,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
+| [0127-word-ladder](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0127-word-ladder) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [1202-smallest-string-with-swaps](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/1357-apply-discount-every-n-orders) |
@@ -136,6 +137,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0112-path-sum](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0112-path-sum) |
+| [0127-word-ladder](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0127-word-ladder) |
 | [0130-surrounded-regions](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0200-number-of-islands) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0653-two-sum-iv-input-is-a-bst) |
@@ -263,6 +265,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0127-word-ladder](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0127-word-ladder) |
 | [1202-smallest-string-with-swaps](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/1202-smallest-string-with-swaps) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/3884-first-matching-character-from-both-ends) |
@@ -293,4 +296,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/3561-resulting-string-after-adjacent-removals) |
+## Bidirectional Search
+|  |
+| ------- |
+| [0127-word-ladder](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0127-word-ladder) |
 <!---LeetCode Topics End-->
