@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0509-fibonacci-number) |
 | [1201-ugly-number-iii](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/1201-ugly-number-iii) |
 | [3360-stone-removal-game](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/3360-stone-removal-game) |
@@ -181,6 +182,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0509-fibonacci-number) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0787-cheapest-flights-within-k-stops) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/3946-maximum-number-of-items-from-sale-i) |
@@ -312,6 +314,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Memoization
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0509-fibonacci-number) |
 ## Eulerian Circuit
 |  |
