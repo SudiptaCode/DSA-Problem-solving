@@ -1,18 +1,23 @@
+
 class Solution {
 public:
-    unordered_map<int,int> dp;
     int fib(int n) {
 
-       if(n<=1){
-        return n;
-       }
-      if(dp.find(n)!=dp.end()){
-        return dp[n];
-      }
+        if(n <= 1) {
+            return n;
+        }
 
-       dp[n]=fib(n-1)+fib(n-2);
+        int prev2 = 0;
+        int prev1 = 1;
 
-       return dp[n];
-       
+        for(int i = 2; i <= n; i++) {
+
+            int curr = prev1 + prev2;
+
+            prev2 = prev1;
+            prev1 = curr;
+        }
+
+        return prev1;
     }
 };
