@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2295-replace-elements-in-an-array](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/2301-match-substring-after-replacement) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/3411-maximum-subarray-with-equal-products) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3934-smallest-unique-subarray](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/3934-smallest-unique-subarray) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/3947-maximum-number-of-items-from-sale-ii) |
@@ -32,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1201-ugly-number-iii](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/1201-ugly-number-iii) |
 | [3360-stone-removal-game](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/3360-stone-removal-game) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/3411-maximum-subarray-with-equal-products) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Sliding Window
 |  |
 | ------- |
@@ -205,12 +207,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Sorting
 |  |
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/1202-smallest-string-with-swaps) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Heap (Priority Queue)
 |  |
