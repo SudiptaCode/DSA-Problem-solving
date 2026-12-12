@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0062-unique-paths](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0509-fibonacci-number) |
 | [1201-ugly-number-iii](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/1201-ugly-number-iii) |
@@ -194,6 +195,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0062-unique-paths](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0070-climbing-stairs) |
 | [0198-house-robber](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0198-house-robber) |
 | [0300-longest-increasing-subsequence](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0300-longest-increasing-subsequence) |
@@ -264,6 +266,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Combinatorics
 |  |
 | ------- |
+| [0062-unique-paths](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0062-unique-paths) |
 | [1201-ugly-number-iii](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/1201-ugly-number-iii) |
 ## Least Common Multiple
 |  |
