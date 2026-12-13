@@ -298,6 +298,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0127-word-ladder](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0127-word-ladder) |
 | [1143-longest-common-subsequence](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/1143-longest-common-subsequence) |
 | [1202-smallest-string-with-swaps](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/1202-smallest-string-with-swaps) |
+| [1844-replace-all-digits-with-characters](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/1844-replace-all-digits-with-characters) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2301-match-substring-after-replacement](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/2301-match-substring-after-replacement) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/3561-resulting-string-after-adjacent-removals) |
