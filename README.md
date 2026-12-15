@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1357-apply-discount-every-n-orders](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/1357-apply-discount-every-n-orders) |
 | [1547-minimum-cost-to-cut-a-stick](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/1547-minimum-cost-to-cut-a-stick) |
 | [1631-path-with-minimum-effort](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/1631-path-with-minimum-effort) |
+| [1992-find-all-groups-of-farmland](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/2097-valid-arrangement-of-pairs) |
 | [2295-replace-elements-in-an-array](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/2295-replace-elements-in-an-array) |
@@ -94,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1202-smallest-string-with-swaps](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1631-path-with-minimum-effort](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/1631-path-with-minimum-effort) |
+| [1992-find-all-groups-of-farmland](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/1992-find-all-groups-of-farmland) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/2097-valid-arrangement-of-pairs) |
 ## Binary Tree
 |  |
@@ -172,6 +174,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1202-smallest-string-with-swaps](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1631-path-with-minimum-effort](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/1631-path-with-minimum-effort) |
+| [1992-find-all-groups-of-farmland](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/1992-find-all-groups-of-farmland) |
 ## Backtracking
 |  |
 | ------- |
@@ -273,6 +276,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0778-swim-in-rising-water](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0778-swim-in-rising-water) |
 | [0994-rotting-oranges](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0994-rotting-oranges) |
 | [1631-path-with-minimum-effort](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/1631-path-with-minimum-effort) |
+| [1992-find-all-groups-of-farmland](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Design
 |  |
