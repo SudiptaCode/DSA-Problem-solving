@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0994-rotting-oranges](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0994-rotting-oranges) |
 | [1202-smallest-string-with-swaps](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/1357-apply-discount-every-n-orders) |
+| [1547-minimum-cost-to-cut-a-stick](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/1547-minimum-cost-to-cut-a-stick) |
 | [1631-path-with-minimum-effort](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/1631-path-with-minimum-effort) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/2097-valid-arrangement-of-pairs) |
@@ -212,6 +213,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0509-fibonacci-number](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0509-fibonacci-number) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1143-longest-common-subsequence](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/1143-longest-common-subsequence) |
+| [1547-minimum-cost-to-cut-a-stick](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/1547-minimum-cost-to-cut-a-stick) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/3946-maximum-number-of-items-from-sale-i) |
@@ -227,6 +229,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/1202-smallest-string-with-swaps) |
+| [1547-minimum-cost-to-cut-a-stick](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/1547-minimum-cost-to-cut-a-stick) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Heap (Priority Queue)
