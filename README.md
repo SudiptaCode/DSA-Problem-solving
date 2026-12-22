@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0189-rotate-array) |
 | [0198-house-robber](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0200-number-of-islands) |
+| [0268-missing-number](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0283-move-zeroes) |
 | [0300-longest-increasing-subsequence](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0300-longest-increasing-subsequence) |
 | [0416-partition-equal-subset-sum](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0416-partition-equal-subset-sum) |
@@ -48,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0062-unique-paths](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0189-rotate-array) |
+| [0268-missing-number](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0268-missing-number) |
 | [0509-fibonacci-number](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0509-fibonacci-number) |
 | [1201-ugly-number-iii](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/1201-ugly-number-iii) |
 | [3360-stone-removal-game](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/3360-stone-removal-game) |
@@ -145,6 +147,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0099-recover-binary-search-tree](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0099-recover-binary-search-tree) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
+| [0268-missing-number](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0268-missing-number) |
 | [0300-longest-increasing-subsequence](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0300-longest-increasing-subsequence) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0700-search-in-a-binary-search-tree](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0700-search-in-a-binary-search-tree) |
@@ -158,6 +161,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0127-word-ladder](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0127-word-ladder) |
+| [0268-missing-number](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0268-missing-number) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [1202-smallest-string-with-swaps](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/1357-apply-discount-every-n-orders) |
@@ -252,6 +256,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0268-missing-number) |
 | [1202-smallest-string-with-swaps](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/1202-smallest-string-with-swaps) |
 | [1547-minimum-cost-to-cut-a-stick](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/1547-minimum-cost-to-cut-a-stick) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
@@ -443,4 +448,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->
