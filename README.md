@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
 | [0130-surrounded-regions](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0130-surrounded-regions) |
 | [0188-best-time-to-buy-and-sell-stock-iv](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0188-best-time-to-buy-and-sell-stock-iv) |
+| [0189-rotate-array](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0189-rotate-array) |
 | [0198-house-robber](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0200-number-of-islands) |
 | [0300-longest-increasing-subsequence](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0300-longest-increasing-subsequence) |
@@ -45,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0002-add-two-numbers) |
 | [0062-unique-paths](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0070-climbing-stairs) |
+| [0189-rotate-array](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0189-rotate-array) |
 | [0509-fibonacci-number](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0509-fibonacci-number) |
 | [1201-ugly-number-iii](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/1201-ugly-number-iii) |
 | [3360-stone-removal-game](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/3360-stone-removal-game) |
@@ -165,6 +167,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0189-rotate-array](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0189-rotate-array) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/3884-first-matching-character-from-both-ends) |
