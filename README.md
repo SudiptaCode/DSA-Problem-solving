@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0189-rotate-array) |
 | [0198-house-robber](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0200-number-of-islands) |
+| [0283-move-zeroes](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0283-move-zeroes) |
 | [0300-longest-increasing-subsequence](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0300-longest-increasing-subsequence) |
 | [0416-partition-equal-subset-sum](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0416-partition-equal-subset-sum) |
 | [0485-max-consecutive-ones](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0485-max-consecutive-ones) |
@@ -168,6 +169,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0189-rotate-array](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0189-rotate-array) |
+| [0283-move-zeroes](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0283-move-zeroes) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/3884-first-matching-character-from-both-ends) |
