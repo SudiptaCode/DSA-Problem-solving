@@ -50,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0319-bulb-switcher) |
 | [0509-fibonacci-number](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0509-fibonacci-number) |
 | [1201-ugly-number-iii](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/1201-ugly-number-iii) |
 | [3360-stone-removal-game](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/3360-stone-removal-game) |
@@ -455,4 +456,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0268-missing-number) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
