@@ -52,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0268-missing-number) |
 | [0319-bulb-switcher](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0319-bulb-switcher) |
 | [0509-fibonacci-number](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0509-fibonacci-number) |
+| [0672-bulb-switcher-ii](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0672-bulb-switcher-ii) |
 | [1201-ugly-number-iii](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/1201-ugly-number-iii) |
 | [3360-stone-removal-game](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/3360-stone-removal-game) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/3411-maximum-subarray-with-equal-products) |
@@ -102,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0543-diameter-of-binary-tree) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0653-two-sum-iv-input-is-a-bst) |
+| [0672-bulb-switcher-ii](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0672-bulb-switcher-ii) |
 | [0743-network-delay-time](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0743-network-delay-time) |
 | [0778-swim-in-rising-water](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0778-swim-in-rising-water) |
 | [0785-is-graph-bipartite](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0785-is-graph-bipartite) |
@@ -188,6 +190,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0130-surrounded-regions](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0200-number-of-islands) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0653-two-sum-iv-input-is-a-bst) |
+| [0672-bulb-switcher-ii](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0672-bulb-switcher-ii) |
 | [0743-network-delay-time](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0743-network-delay-time) |
 | [0778-swim-in-rising-water](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0778-swim-in-rising-water) |
 | [0785-is-graph-bipartite](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0785-is-graph-bipartite) |
@@ -456,6 +459,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0268-missing-number) |
+| [0672-bulb-switcher-ii](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0672-bulb-switcher-ii) |
 ## Brainteaser
 |  |
 | ------- |
