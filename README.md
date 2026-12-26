@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0004-median-of-two-sorted-arrays) |
+| [0014-longest-common-prefix](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0014-longest-common-prefix) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
@@ -360,6 +361,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0014-longest-common-prefix) |
 | [0127-word-ladder](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0127-word-ladder) |
 | [1143-longest-common-subsequence](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/1143-longest-common-subsequence) |
 | [1202-smallest-string-with-swaps](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/1202-smallest-string-with-swaps) |
@@ -477,4 +479,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0319-bulb-switcher) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/Mrholmes-cyber/DSA-Problem-solving/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
